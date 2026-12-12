@@ -1,0 +1,15 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+
+# OS / editor clutter
+.DS_Store
+~$*.docx
+
+# Legacy (pre-thesis_lab) large/derived files
+data/raw/*.parquet
+results/results.csv

@@ -1,0 +1,12 @@
+hypothesis,defect,n=100,n=250,n=500,robust_across_n
+H1 (quality > model),Label noise,yes,yes,yes,yes
+H1 (quality > model),Feature corruption,no,no,no,yes
+H1 (quality > model),Class imbalance,yes,yes,no,no
+H2 (complex degrade faster),Label noise,no,yes,yes,no
+H2 (complex degrade faster),Feature corruption,no,no,no,yes
+H2 (complex degrade faster),Class imbalance,no,no,no,yes
+H1 with original MLP (robustness),Label noise,no,no,yes,no
+H1 with original MLP (robustness),Feature corruption,no,no,no,yes
+H1 with original MLP (robustness),Class imbalance,no,no,no,yes
+RQ3 ranking at max severity,all,LN > CI > FC,LN > CI > FC,LN > CI > FC,yes
+RQ3 ranking consistent across models (W ≥ 0.7),all,yes,no,no,no

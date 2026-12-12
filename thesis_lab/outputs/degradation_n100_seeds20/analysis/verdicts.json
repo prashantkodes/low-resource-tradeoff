@@ -1,0 +1,22 @@
+{
+  "n": 100,
+  "n_datasets": 6,
+  "H1": {
+    "label_noise": true,
+    "feature_corruption": false,
+    "class_imbalance": true
+  },
+  "H2": {
+    "label_noise": false,
+    "feature_corruption": false,
+    "class_imbalance": false
+  },
+  "RQ3_ranking_max": "label_noise > class_imbalance > feature_corruption",
+  "RQ3_consistent": true,
+  "H1_with_mlp_es": {
+    "label_noise": false,
+    "feature_corruption": false,
+    "class_imbalance": false
+  },
+  "model_choice_spread": 0.05536633803334865
+}

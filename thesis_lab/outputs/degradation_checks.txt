@@ -1,0 +1,118 @@
+[PASS] spambase label noise: exactly round(rate*n) labels flipped at every rate
+[PASS] spambase label noise: labels stay binary
+[PASS] spambase label noise: severity 0 leaves labels unchanged
+[PASS] spambase label noise: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] spambase label noise: same seed -> same flips; different seed -> different
+[PASS] spambase imbalance: every subset has exactly n=100 unique rows
+[PASS] spambase imbalance: class counts match the target ratio exactly
+[PASS] spambase imbalance: rows come only from the pool, never the test set
+[PASS] spambase imbalance: minority >= 20 at every ratio
+[PASS] spambase imbalance: minority rows nested across ratios
+[PASS] spambase corruption: exact cell counts (categorical == k; numeric <= k)
+[PASS] spambase corruption: numeric values stay inside the training [min, max]
+[PASS] spambase corruption: whole-number columns stay whole numbers
+[PASS] spambase corruption: categorical values are valid categories
+[PASS] spambase corruption: severity 0 leaves features unchanged
+[PASS] spambase corruption: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] spambase corruption: deterministic for a fixed seed
+[PASS] spambase: defect functions never mutate their inputs
+[PASS] spambase: test set unchanged after all defect operations
+[PASS] wine_quality_red label noise: exactly round(rate*n) labels flipped at every rate
+[PASS] wine_quality_red label noise: labels stay binary
+[PASS] wine_quality_red label noise: severity 0 leaves labels unchanged
+[PASS] wine_quality_red label noise: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] wine_quality_red label noise: same seed -> same flips; different seed -> different
+[PASS] wine_quality_red imbalance: every subset has exactly n=100 unique rows
+[PASS] wine_quality_red imbalance: class counts match the target ratio exactly
+[PASS] wine_quality_red imbalance: rows come only from the pool, never the test set
+[PASS] wine_quality_red imbalance: minority >= 20 at every ratio
+[PASS] wine_quality_red imbalance: minority rows nested across ratios
+[PASS] wine_quality_red corruption: exact cell counts (categorical == k; numeric <= k)
+[PASS] wine_quality_red corruption: numeric values stay inside the training [min, max]
+[PASS] wine_quality_red corruption: whole-number columns stay whole numbers
+[PASS] wine_quality_red corruption: categorical values are valid categories
+[PASS] wine_quality_red corruption: severity 0 leaves features unchanged
+[PASS] wine_quality_red corruption: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] wine_quality_red corruption: deterministic for a fixed seed
+[PASS] wine_quality_red: defect functions never mutate their inputs
+[PASS] wine_quality_red: test set unchanged after all defect operations
+[PASS] pima_diabetes label noise: exactly round(rate*n) labels flipped at every rate
+[PASS] pima_diabetes label noise: labels stay binary
+[PASS] pima_diabetes label noise: severity 0 leaves labels unchanged
+[PASS] pima_diabetes label noise: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] pima_diabetes label noise: same seed -> same flips; different seed -> different
+[PASS] pima_diabetes imbalance: every subset has exactly n=100 unique rows
+[PASS] pima_diabetes imbalance: class counts match the target ratio exactly
+[PASS] pima_diabetes imbalance: rows come only from the pool, never the test set
+[PASS] pima_diabetes imbalance: minority >= 20 at every ratio
+[PASS] pima_diabetes imbalance: minority rows nested across ratios
+[PASS] pima_diabetes corruption: exact cell counts (categorical == k; numeric <= k)
+[PASS] pima_diabetes corruption: numeric values stay inside the training [min, max]
+[PASS] pima_diabetes corruption: whole-number columns stay whole numbers
+[PASS] pima_diabetes corruption: categorical values are valid categories
+[PASS] pima_diabetes corruption: severity 0 leaves features unchanged
+[PASS] pima_diabetes corruption: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] pima_diabetes corruption: deterministic for a fixed seed
+[PASS] pima_diabetes: defect functions never mutate their inputs
+[PASS] pima_diabetes: test set unchanged after all defect operations
+[PASS] mushroom label noise: exactly round(rate*n) labels flipped at every rate
+[PASS] mushroom label noise: labels stay binary
+[PASS] mushroom label noise: severity 0 leaves labels unchanged
+[PASS] mushroom label noise: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] mushroom label noise: same seed -> same flips; different seed -> different
+[PASS] mushroom imbalance: every subset has exactly n=100 unique rows
+[PASS] mushroom imbalance: class counts match the target ratio exactly
+[PASS] mushroom imbalance: rows come only from the pool, never the test set
+[PASS] mushroom imbalance: minority >= 20 at every ratio
+[PASS] mushroom imbalance: minority rows nested across ratios
+[PASS] mushroom corruption: exact cell counts (categorical == k; numeric <= k)
+[PASS] mushroom corruption: numeric values stay inside the training [min, max]
+[PASS] mushroom corruption: whole-number columns stay whole numbers
+[PASS] mushroom corruption: categorical values are valid categories
+[PASS] mushroom corruption: severity 0 leaves features unchanged
+[PASS] mushroom corruption: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] mushroom corruption: deterministic for a fixed seed
+[PASS] mushroom: defect functions never mutate their inputs
+[PASS] mushroom: test set unchanged after all defect operations
+[PASS] adult label noise: exactly round(rate*n) labels flipped at every rate
+[PASS] adult label noise: labels stay binary
+[PASS] adult label noise: severity 0 leaves labels unchanged
+[PASS] adult label noise: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] adult label noise: same seed -> same flips; different seed -> different
+[PASS] adult imbalance: every subset has exactly n=100 unique rows
+[PASS] adult imbalance: class counts match the target ratio exactly
+[PASS] adult imbalance: rows come only from the pool, never the test set
+[PASS] adult imbalance: minority >= 20 at every ratio
+[PASS] adult imbalance: minority rows nested across ratios
+[PASS] adult corruption: exact cell counts (categorical == k; numeric <= k)
+[PASS] adult corruption: numeric values stay inside the training [min, max]
+[PASS] adult corruption: whole-number columns stay whole numbers
+[PASS] adult corruption: categorical values are valid categories
+[PASS] adult corruption: severity 0 leaves features unchanged
+[PASS] adult corruption: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] adult corruption: deterministic for a fixed seed
+[PASS] adult: defect functions never mutate their inputs
+[PASS] adult: test set unchanged after all defect operations
+[PASS] magic_gamma label noise: exactly round(rate*n) labels flipped at every rate
+[PASS] magic_gamma label noise: labels stay binary
+[PASS] magic_gamma label noise: severity 0 leaves labels unchanged
+[PASS] magic_gamma label noise: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] magic_gamma label noise: same seed -> same flips; different seed -> different
+[PASS] magic_gamma imbalance: every subset has exactly n=100 unique rows
+[PASS] magic_gamma imbalance: class counts match the target ratio exactly
+[PASS] magic_gamma imbalance: rows come only from the pool, never the test set
+[PASS] magic_gamma imbalance: minority >= 20 at every ratio
+[PASS] magic_gamma imbalance: minority rows nested across ratios
+[PASS] magic_gamma corruption: exact cell counts (categorical == k; numeric <= k)
+[PASS] magic_gamma corruption: numeric values stay inside the training [min, max]
+[PASS] magic_gamma corruption: whole-number columns stay whole numbers
+[PASS] magic_gamma corruption: categorical values are valid categories
+[PASS] magic_gamma corruption: severity 0 leaves features unchanged
+[PASS] magic_gamma corruption: severities nested (10% ⊆ 20% ⊆ 30%)
+[PASS] magic_gamma corruption: deterministic for a fixed seed
+[PASS] magic_gamma: defect functions never mutate their inputs
+[PASS] magic_gamma: test set unchanged after all defect operations
+114/114 checks passed
+
+Infeasible imbalance conditions in the full grid (reported, not failed):
+  none

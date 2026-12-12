@@ -1,0 +1,43 @@
+n,classifier,check,main,settings_matching,tuned_matches,tuned_value,robust
+100,xgboost,R1_label_noise,True,9,True,True,True
+100,xgboost,R1_feature_corruption,True,9,True,True,True
+100,xgboost,R1_class_imbalance,True,9,True,True,True
+100,xgboost,R2_label_noise,complex faster,9,True,complex faster,True
+100,xgboost,R2_feature_corruption,complex faster,9,True,complex faster,True
+100,xgboost,R2_class_imbalance,not faster,7,False,complex faster,True
+100,xgboost,R3_order,LN > FC > CI,6,False,LN > CI > FC,False
+100,mlp,R1_label_noise,True,9,True,True,True
+100,mlp,R1_feature_corruption,True,9,True,True,True
+100,mlp,R1_class_imbalance,True,9,True,True,True
+100,mlp,R2_label_noise,complex faster,9,True,complex faster,True
+100,mlp,R2_feature_corruption,complex faster,9,True,complex faster,True
+100,mlp,R2_class_imbalance,not faster,9,True,not faster,True
+100,mlp,R3_order,LN > FC > CI,6,True,LN > FC > CI,False
+250,xgboost,R1_label_noise,True,9,True,True,True
+250,xgboost,R1_feature_corruption,True,9,True,True,True
+250,xgboost,R1_class_imbalance,False,9,True,False,True
+250,xgboost,R2_label_noise,complex faster,9,True,complex faster,True
+250,xgboost,R2_feature_corruption,complex faster,9,True,complex faster,True
+250,xgboost,R2_class_imbalance,not faster,9,True,not faster,True
+250,xgboost,R3_order,LN > FC > CI,9,True,LN > FC > CI,True
+250,mlp,R1_label_noise,True,9,True,True,True
+250,mlp,R1_feature_corruption,True,6,True,True,False
+250,mlp,R1_class_imbalance,False,9,True,False,True
+250,mlp,R2_label_noise,complex faster,9,True,complex faster,True
+250,mlp,R2_feature_corruption,complex faster,6,True,complex faster,False
+250,mlp,R2_class_imbalance,not faster,9,True,not faster,True
+250,mlp,R3_order,LN > FC > CI,9,True,LN > FC > CI,True
+500,xgboost,R1_label_noise,True,9,True,True,True
+500,xgboost,R1_feature_corruption,False,6,True,False,False
+500,xgboost,R1_class_imbalance,False,9,True,False,True
+500,xgboost,R2_label_noise,complex faster,9,True,complex faster,True
+500,xgboost,R2_feature_corruption,complex faster,9,True,complex faster,True
+500,xgboost,R2_class_imbalance,not faster,9,True,not faster,True
+500,xgboost,R3_order,LN > FC > CI,9,True,LN > FC > CI,True
+500,mlp,R1_label_noise,True,9,True,True,True
+500,mlp,R1_feature_corruption,False,7,True,False,True
+500,mlp,R1_class_imbalance,False,9,True,False,True
+500,mlp,R2_label_noise,complex faster,9,True,complex faster,True
+500,mlp,R2_feature_corruption,complex faster,9,True,complex faster,True
+500,mlp,R2_class_imbalance,not faster,9,True,not faster,True
+500,mlp,R3_order,LN > FC > CI,9,True,LN > FC > CI,True

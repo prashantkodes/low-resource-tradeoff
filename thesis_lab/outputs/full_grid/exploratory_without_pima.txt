@@ -1,0 +1,17 @@
+  n             defect   sev   clf  sev_gt  k    H1
+100    class_imbalance 0.347 0.211       4  5  True
+250    class_imbalance 0.364 0.303       3  5 False
+500    class_imbalance 0.354 0.364       2  5 False
+100 feature_corruption 0.141 0.316       2  5 False
+250 feature_corruption 0.206 0.478       2  5 False
+500 feature_corruption 0.217 0.447       1  5 False
+100        label_noise 0.512 0.128       5  5  True
+250        label_noise 0.539 0.200       5  5  True
+500        label_noise 0.524 0.230       5  5  True
+np.float64(-0.7)
+         dataset  eta_severity  eta_classifier
+           adult         0.304           0.260
+     magic_gamma         0.172           0.612
+        mushroom         0.282           0.319
+        spambase         0.259           0.545
+wine_quality_red         0.754           0.082

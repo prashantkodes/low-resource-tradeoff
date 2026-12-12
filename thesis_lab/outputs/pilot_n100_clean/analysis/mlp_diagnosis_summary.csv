@@ -1,0 +1,5 @@
+variant,epochs_run,train_macro_f1,test_macro_f1,test_seed_sd
+"A_proposal (early stop, val=10 rows)",17.7333,0.6581,0.6153,0.128
+B_no_early_stop (200 epochs),183.2,0.9885,0.7785,0.0261
+C_early_stop + batch 16,16.4333,0.7749,0.7063,0.0706
+D_no_early_stop + batch 16,186.6,0.9993,0.7763,0.0257

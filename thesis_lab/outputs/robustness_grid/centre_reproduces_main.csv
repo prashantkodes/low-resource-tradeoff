@@ -1,0 +1,7 @@
+n,classifier,max_abs_diff
+100,xgboost,0.0
+100,mlp,0.0
+250,xgboost,0.0
+250,mlp,0.0
+500,xgboost,0.0
+500,mlp,0.0

@@ -1,0 +1,7 @@
+dataset,rows,features,numeric,categorical,missing_cells,positive_rate,pool_rows,test_rows,n100_class0,n100_class1
+spambase,4601,57,57,0,0,0.394,3220,1381,61,39
+wine_quality_red,1599,11,11,0,0,0.535,1119,480,47,53
+pima_diabetes,768,8,8,0,0,0.349,537,231,65,35
+mushroom,8124,22,0,22,0,0.482,5686,2438,52,48
+adult,45222,14,6,8,0,0.248,31655,13567,75,25
+magic_gamma,19020,10,10,0,0,0.648,13314,5706,35,65

@@ -1,0 +1,5 @@
+variant,epochs_run,train_macro_f1,val_macro_f1,overfit_gap,val_seed_sd,runs_hit_cap
+"A_proposal (early stop, val=10 rows)",17.7333,0.6581,0.6186,0.0395,0.1253,0/30
+B_no_early_stop (200 epochs),183.2,0.9885,0.779,0.2095,0.0246,22/30
+C_early_stop + batch 16,16.4333,0.7749,0.7124,0.0624,0.0681,0/30
+D_no_early_stop + batch 16,186.6,0.9993,0.7759,0.2234,0.0225,20/30

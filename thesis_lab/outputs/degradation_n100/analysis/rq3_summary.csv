@@ -1,0 +1,3 @@
+level,drop_label_noise,drop_feature_corruption,drop_class_imbalance,ranking,friedman_p,W,concordance_W
+level1,0.03425368755800782,0.009525155743653835,0.009879788136605679,label_noise > class_imbalance > feature_corruption,0.04214384350927651,0.5277777777777773,0.48
+max,0.1268901405395074,0.03614203579348245,0.0630248263767783,label_noise > class_imbalance > feature_corruption,0.0301973834223185,0.5833333333333334,0.84

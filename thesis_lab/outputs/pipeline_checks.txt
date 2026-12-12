@@ -1,0 +1,60 @@
+[PASS] spambase: test set is identical on every call (frozen)
+[PASS] spambase: pool and test are disjoint (no leakage)
+[PASS] spambase: pool + test cover all rows
+[PASS] spambase: every subset has exactly n=100 unique rows
+[PASS] spambase: every subset is drawn only from the pool
+[PASS] spambase: same seed -> same rows (reproducible)
+[PASS] spambase: different seeds -> different subsets
+[PASS] spambase: subsets keep the pool's class ratio within 1 sample
+[PASS] wine_quality_red: test set is identical on every call (frozen)
+[PASS] wine_quality_red: pool and test are disjoint (no leakage)
+[PASS] wine_quality_red: pool + test cover all rows
+[PASS] wine_quality_red: every subset has exactly n=100 unique rows
+[PASS] wine_quality_red: every subset is drawn only from the pool
+[PASS] wine_quality_red: same seed -> same rows (reproducible)
+[PASS] wine_quality_red: different seeds -> different subsets
+[PASS] wine_quality_red: subsets keep the pool's class ratio within 1 sample
+[PASS] pima_diabetes: test set is identical on every call (frozen)
+[PASS] pima_diabetes: pool and test are disjoint (no leakage)
+[PASS] pima_diabetes: pool + test cover all rows
+[PASS] pima_diabetes: every subset has exactly n=100 unique rows
+[PASS] pima_diabetes: every subset is drawn only from the pool
+[PASS] pima_diabetes: same seed -> same rows (reproducible)
+[PASS] pima_diabetes: different seeds -> different subsets
+[PASS] pima_diabetes: subsets keep the pool's class ratio within 1 sample
+[PASS] mushroom: test set is identical on every call (frozen)
+[PASS] mushroom: pool and test are disjoint (no leakage)
+[PASS] mushroom: pool + test cover all rows
+[PASS] mushroom: every subset has exactly n=100 unique rows
+[PASS] mushroom: every subset is drawn only from the pool
+[PASS] mushroom: same seed -> same rows (reproducible)
+[PASS] mushroom: different seeds -> different subsets
+[PASS] mushroom: subsets keep the pool's class ratio within 1 sample
+[PASS] adult: test set is identical on every call (frozen)
+[PASS] adult: pool and test are disjoint (no leakage)
+[PASS] adult: pool + test cover all rows
+[PASS] adult: every subset has exactly n=100 unique rows
+[PASS] adult: every subset is drawn only from the pool
+[PASS] adult: same seed -> same rows (reproducible)
+[PASS] adult: different seeds -> different subsets
+[PASS] adult: subsets keep the pool's class ratio within 1 sample
+[PASS] magic_gamma: test set is identical on every call (frozen)
+[PASS] magic_gamma: pool and test are disjoint (no leakage)
+[PASS] magic_gamma: pool + test cover all rows
+[PASS] magic_gamma: every subset has exactly n=100 unique rows
+[PASS] magic_gamma: every subset is drawn only from the pool
+[PASS] magic_gamma: same seed -> same rows (reproducible)
+[PASS] magic_gamma: different seeds -> different subsets
+[PASS] magic_gamma: subsets keep the pool's class ratio within 1 sample
+[PASS] determinism: logistic_regression gives identical macro-F1 on re-run
+[PASS] determinism: decision_tree gives identical macro-F1 on re-run
+[PASS] determinism: random_forest gives identical macro-F1 on re-run
+[PASS] determinism: xgboost gives identical macro-F1 on re-run
+[PASS] determinism: mlp gives identical macro-F1 on re-run
+[PASS] Table 4: LR L2 (l1_ratio=0), C=1.0
+[PASS] Table 4: DT max_depth=4, min_samples_leaf=5
+[PASS] Table 4: RF 100 trees, depth 6, leaf 3
+[PASS] Table 4: XGB depth 3, 100 trees, lr 0.1, subsample 0.8, lambda 1.0
+[PASS] Table 4 + D-10: MLP (64,32) relu alpha=0.01 max 200 epochs, early stopping OFF
+[PASS] Robustness mlp_es == proposal Table 4 exactly (early stopping, patience 10)
+59/59 checks passed

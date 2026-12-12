@@ -1,0 +1,9 @@
+[PASS] X1 re-run reproduces all 150 stored results exactly (timings excluded)
+[PASS] X2 hand-computed macro-F1 and MCC match stored values in 150/150 runs
+[PASS] X3 no training row appears in the test set (30 index sets)
+[PASS] X4 Friedman chi2 by formula 17.733 = stored 17.733; W = 0.739
+X5 MLP A vs B by training size (validation macro-F1, test set not used):
+     n=100: A val 0.619 | B val 0.779 | B better in 30/30 runs | epochs A 18, B 183
+     n=250: A val 0.705 | B val 0.807 | B better in 30/30 runs | epochs A 21, B 183
+     n=500: A val 0.789 | B val 0.824 | B better in 20/30 runs | epochs A 25, B 179
+[PASS] X5 option B is at least as good as A at every training size

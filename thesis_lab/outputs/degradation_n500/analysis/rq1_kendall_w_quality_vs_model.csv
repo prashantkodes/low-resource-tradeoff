@@ -1,0 +1,4 @@
+defect,W_quality_mean,W_model_mean
+label_noise,0.9456,0.6559999999999999
+feature_corruption,0.808,0.6020000000000001
+class_imbalance,0.7920000000000007,0.6480000000000001

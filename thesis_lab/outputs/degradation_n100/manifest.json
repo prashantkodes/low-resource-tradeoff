@@ -1,0 +1,213 @@
+{
+  "created_utc": "2026-12-12T07:57:07+00:00",
+  "python": "3.14.3",
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "packages": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.0",
+    "scipy": "1.18.0",
+    "scikit-posthocs": "0.14.0",
+    "matplotlib": "3.11.1"
+  },
+  "data_sha256": {
+    "data/raw/adult/adult.data": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+    "data/raw/adult/adult.test": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05",
+    "data/raw/diabetes.csv": "b78029447fae2743b3218bb2b76ef0d04afe8d7e55ce2faf4d1ec82d8f8ae8ac",
+    "data/raw/magic_gamma/magic04.data": "e9314b7ebd4b4b59a3b3d65f7316663963777b16a46786877651dbbaa640b36a",
+    "data/raw/mushroom.csv": "4d530761c1b24b7ede8d7cce68f86fe9aefd55e4a1aa31165338cfe5ff3ff65b",
+    "data/raw/spambase.csv": "294f6669272928152a8f5cf9aec31bfd902eb06a05b8bc87baf0110a95e8ee83",
+    "data/raw/wine_quality.csv": "40d6fed960efb06e50b34e24fc3b09de4e63d87e2167b4276b0c6597bc061f63"
+  },
+  "code_sha256": {
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/config.py": "eec81c26f960c515ad768039a17ce67f22745ac41128b95ec1a35e320bff4164",
+    "lab/data.py": "e39ae772f6cad0058eb86fd9839d4a33b8ac03264b8aa771482caa96c82b2121",
+    "lab/degradation.py": "445c35fad29c4c441dd515bd71993b1c55c7c38b3e18017da0d6786afd008175",
+    "lab/metrics.py": "47e0db561a717eb58cca28b0e73df3288d59f5744f8199e1732d4aafcdee634f",
+    "lab/models.py": "e16cf8454e707b28b7f855ffcda7dd6eaac62ec346efb41e3f8700a0312c2555",
+    "lab/provenance.py": "f686492dd58ff635955e753d6075098d1fc770a4346b8a673d4a91605edffb3c",
+    "lab/splits.py": "09f652b298c18bd0eeeae7472dbb8eccad96a69419963550951a9b0b4e3e212a",
+    "scripts/01_audit_data.py": "d747663f099eed64aa6e55cbd2437a2ae3dff38ec3512a209693298d5f7c30c8",
+    "scripts/02_run_pilot.py": "666e8422fba8bf6dda76c17dd9763b3e6e642d12755ac56bab33f31060442dcf",
+    "scripts/03_analyze_pilot.py": "7d2f3b79432527e8af8831a8fa2a5ab58448ee15339b96ad44a5cd9faacc2460",
+    "scripts/04_diagnose_mlp.py": "32f88a11e86bc864a3c8513c70dd5b809e27f9f33e8a307abb85609fcfc8b6bf",
+    "scripts/05_diagnose_mlp_validation.py": "420d6ea39645598210551cde974e3a631da7f57358dbbd3094f37e720da7a130",
+    "scripts/06_mlp_evidence_pack.py": "804c66286be3387d0faf8206fb849839b3b5ba01ccc0711cbf1634746c7b9d11",
+    "scripts/07_audit_degradation.py": "4e12a1ec047e9671af8880e450246006a8c16f7127b26db2d0094bb53be5ed35",
+    "scripts/08_supervisory_crosscheck.py": "70c44e08b74a3947a3bf9d220225d3bccd50a541073a7284b661af8da850be5f",
+    "scripts/09_run_degradation.py": "c4db9675944bd790e389712942d2c241b1e5f37bf92c13998553083a4a03a6f1"
+  },
+  "config": {
+    "LAB_DIR": "/Users/prashantkhanal/Desktop/Thesis/Development/code/low-resource-tradeoff/thesis_lab",
+    "PROJECT_DIR": "/Users/prashantkhanal/Desktop/Thesis/Development/code/low-resource-tradeoff",
+    "RAW_DIR": "/Users/prashantkhanal/Desktop/Thesis/Development/code/low-resource-tradeoff/data/raw",
+    "OUTPUT_DIR": "/Users/prashantkhanal/Desktop/Thesis/Development/code/low-resource-tradeoff/thesis_lab/outputs",
+    "DATASETS": [
+      "spambase",
+      "wine_quality_red",
+      "pima_diabetes",
+      "mushroom",
+      "adult",
+      "magic_gamma"
+    ],
+    "WINE_POSITIVE_THRESHOLD": 6,
+    "TEST_FRACTION": 0.3,
+    "TEST_SPLIT_SEED": 42,
+    "PILOT_NAME": "pilot_n100_clean",
+    "PILOT_N": 100,
+    "SEEDS": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "COMPLEXITY_ORDER": [
+      "logistic_regression",
+      "decision_tree",
+      "random_forest",
+      "xgboost",
+      "mlp"
+    ],
+    "COMPLEXITY_RANK": {
+      "logistic_regression": 1,
+      "decision_tree": 2,
+      "random_forest": 3,
+      "xgboost": 4,
+      "mlp": 5
+    },
+    "MLP_VARIANT_A": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "activation": "relu",
+      "alpha": 0.01,
+      "early_stopping": true,
+      "n_iter_no_change": 10,
+      "max_iter": 200,
+      "validation_fraction": 0.1
+    },
+    "CLASSIFIER_PARAMS": {
+      "logistic_regression": {
+        "C": 1.0,
+        "l1_ratio": 0.0,
+        "max_iter": 1000
+      },
+      "decision_tree": {
+        "max_depth": 4,
+        "min_samples_leaf": 5
+      },
+      "random_forest": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "min_samples_leaf": 3,
+        "n_jobs": 1
+      },
+      "xgboost": {
+        "max_depth": 3,
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "subsample": 0.8,
+        "reg_lambda": 1.0,
+        "n_jobs": 1,
+        "eval_metric": "logloss",
+        "tree_method": "hist"
+      },
+      "mlp": {
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "activation": "relu",
+        "alpha": 0.01,
+        "early_stopping": false,
+        "n_iter_no_change": 10,
+        "max_iter": 200,
+        "validation_fraction": 0.1
+      },
+      "mlp_es": {
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "activation": "relu",
+        "alpha": 0.01,
+        "early_stopping": true,
+        "n_iter_no_change": 10,
+        "max_iter": 200,
+        "validation_fraction": 0.1
+      }
+    },
+    "ROBUSTNESS_CLASSIFIERS": [
+      "mlp_es"
+    ],
+    "SAMPLE_SIZES": [
+      100,
+      250,
+      500
+    ],
+    "DEFECT_TYPES": [
+      "label_noise",
+      "class_imbalance",
+      "feature_corruption"
+    ],
+    "LABEL_NOISE_RATES": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "IMBALANCE_RATIOS": {
+      "100": [
+        1,
+        2,
+        4
+      ],
+      "250": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "500": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "MIN_MINORITY": 20,
+    "EXCLUDE_AT_N": {
+      "500": [
+        "pima_diabetes"
+      ]
+    },
+    "FEATURE_CORRUPTION_RATES": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "CATEGORICAL_CORRUPTION_MAX": 0.3,
+    "DEFECT_SALT": {
+      "label_noise": 101,
+      "class_imbalance": 202,
+      "feature_corruption": 303
+    },
+    "PRIMARY_METRIC": "macro_f1",
+    "METRICS": [
+      "macro_f1",
+      "mcc",
+      "balanced_accuracy",
+      "auc_roc"
+    ],
+    "ALPHA": 0.05
+  },
+  "n_runs": 1800,
+  "wall_seconds": 79.6
+}

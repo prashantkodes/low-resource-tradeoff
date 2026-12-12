@@ -1,0 +1,121 @@
+dataset,seed,variant,epochs_run,train_macro_f1,test_macro_f1
+spambase,0,"A_proposal (early stop, val=10 rows)",23,0.9253333333333333,0.8090890136836046
+spambase,0,B_no_early_stop (200 epochs),155,1.0,0.8782540284783288
+spambase,0,C_early_stop + batch 16,15,0.9253333333333333,0.8152499947341965
+spambase,0,D_no_early_stop + batch 16,188,1.0,0.8782540284783288
+spambase,1,"A_proposal (early stop, val=10 rows)",23,0.7931985294117647,0.7625178137374783
+spambase,1,B_no_early_stop (200 epochs),200,0.989441452856087,0.8560258548790659
+spambase,1,C_early_stop + batch 16,15,0.7931985294117647,0.7811487533455417
+spambase,1,D_no_early_stop + batch 16,200,1.0,0.8409719023491479
+spambase,2,"A_proposal (early stop, val=10 rows)",14,0.46081504702194354,0.44661277261176735
+spambase,2,B_no_early_stop (200 epochs),200,0.9895386546709908,0.79320425011068
+spambase,2,C_early_stop + batch 16,22,0.8901098901098901,0.7866924173138152
+spambase,2,D_no_early_stop + batch 16,127,0.989441452856087,0.8001267077556615
+spambase,3,"A_proposal (early stop, val=10 rows)",22,0.8914930555555556,0.8226002788249314
+spambase,3,B_no_early_stop (200 epochs),200,0.989441452856087,0.8797127390393569
+spambase,3,C_early_stop + batch 16,14,0.8914930555555556,0.8208799858102566
+spambase,3,D_no_early_stop + batch 16,119,0.989441452856087,0.8827199205633729
+spambase,4,"A_proposal (early stop, val=10 rows)",22,0.8826666666666667,0.754887991308026
+spambase,4,B_no_early_stop (200 epochs),165,1.0,0.8861783159624144
+spambase,4,C_early_stop + batch 16,17,0.9253333333333333,0.8542465637762244
+spambase,4,D_no_early_stop + batch 16,200,1.0,0.8837414995736121
+wine_quality_red,0,"A_proposal (early stop, val=10 rows)",18,0.6956168831168831,0.6919194344870345
+wine_quality_red,0,B_no_early_stop (200 epochs),200,0.9798711755233495,0.7197385620915033
+wine_quality_red,0,C_early_stop + batch 16,13,0.7171717171717171,0.6782225627274469
+wine_quality_red,0,D_no_early_stop + batch 16,200,1.0,0.7282419343599749
+wine_quality_red,1,"A_proposal (early stop, val=10 rows)",15,0.537620849096259,0.5879754645111679
+wine_quality_red,1,B_no_early_stop (200 epochs),200,0.9799277398635087,0.6415671019727702
+wine_quality_red,1,C_early_stop + batch 16,12,0.5416666666666666,0.5892012994286995
+wine_quality_red,1,D_no_early_stop + batch 16,200,1.0,0.6354150842668589
+wine_quality_red,2,"A_proposal (early stop, val=10 rows)",12,0.4900040799673603,0.5156363833821287
+wine_quality_red,2,B_no_early_stop (200 epochs),200,1.0,0.7148797148797148
+wine_quality_red,2,C_early_stop + batch 16,16,0.78,0.7143738245501258
+wine_quality_red,2,D_no_early_stop + batch 16,200,1.0,0.7056298295106096
+wine_quality_red,3,"A_proposal (early stop, val=10 rows)",12,0.33035714285714285,0.3239038341036531
+wine_quality_red,3,B_no_early_stop (200 epochs),200,0.9799277398635087,0.7350014562748055
+wine_quality_red,3,C_early_stop + batch 16,26,0.8696741854636592,0.7289972899728997
+wine_quality_red,3,D_no_early_stop + batch 16,200,1.0,0.7223852947699372
+wine_quality_red,4,"A_proposal (early stop, val=10 rows)",17,0.6715927750410509,0.5830590300636384
+wine_quality_red,4,B_no_early_stop (200 epochs),200,0.9798711755233495,0.7123751628310899
+wine_quality_red,4,C_early_stop + batch 16,14,0.6897207486738064,0.677734375
+wine_quality_red,4,D_no_early_stop + batch 16,200,1.0,0.705881074785647
+pima_diabetes,0,"A_proposal (early stop, val=10 rows)",18,0.6471418489767113,0.5177090190915076
+pima_diabetes,0,B_no_early_stop (200 epochs),200,0.956043956043956,0.6607185917530745
+pima_diabetes,0,C_early_stop + batch 16,14,0.7085964060223409,0.5909090909090909
+pima_diabetes,0,D_no_early_stop + batch 16,200,1.0,0.6934406613727837
+pima_diabetes,1,"A_proposal (early stop, val=10 rows)",17,0.7242647058823529,0.6333034842070987
+pima_diabetes,1,B_no_early_stop (200 epochs),200,0.9777183600713013,0.6595678435768105
+pima_diabetes,1,C_early_stop + batch 16,13,0.7287415968864253,0.6495144789318537
+pima_diabetes,1,D_no_early_stop + batch 16,200,1.0,0.6767881382478855
+pima_diabetes,2,"A_proposal (early stop, val=10 rows)",19,0.5704340097763294,0.5102819588721645
+pima_diabetes,2,B_no_early_stop (200 epochs),200,0.9777183600713013,0.6784649035593557
+pima_diabetes,2,C_early_stop + batch 16,13,0.5733333333333333,0.5225347852389595
+pima_diabetes,2,D_no_early_stop + batch 16,200,1.0,0.6441461267605634
+pima_diabetes,3,"A_proposal (early stop, val=10 rows)",26,0.7304582210242587,0.6201415188359578
+pima_diabetes,3,B_no_early_stop (200 epochs),200,0.988936829295276,0.7176705191157235
+pima_diabetes,3,C_early_stop + batch 16,15,0.6973285958678774,0.5958363972918832
+pima_diabetes,3,D_no_early_stop + batch 16,200,1.0,0.691814425890859
+pima_diabetes,4,"A_proposal (early stop, val=10 rows)",17,0.6710526315789473,0.613308223477715
+pima_diabetes,4,B_no_early_stop (200 epochs),200,0.9890817774866252,0.6389526032680402
+pima_diabetes,4,C_early_stop + batch 16,13,0.6973285958678774,0.6431632449671119
+pima_diabetes,4,D_no_early_stop + batch 16,200,1.0,0.6594502897994627
+mushroom,0,"A_proposal (early stop, val=10 rows)",24,0.9,0.8798136805329471
+mushroom,0,B_no_early_stop (200 epochs),133,1.0,0.97081282746371
+mushroom,0,C_early_stop + batch 16,14,0.8998397435897436,0.8850675344406791
+mushroom,0,D_no_early_stop + batch 16,158,1.0,0.9835665561217611
+mushroom,1,"A_proposal (early stop, val=10 rows)",22,0.9699248120300752,0.9057183960600124
+mushroom,1,B_no_early_stop (200 epochs),108,1.0,0.9398426350882245
+mushroom,1,C_early_stop + batch 16,14,0.9799277398635087,0.9031217053339455
+mushroom,1,D_no_early_stop + batch 16,155,1.0,0.9444246977703519
+mushroom,2,"A_proposal (early stop, val=10 rows)",23,0.9291426257718393,0.886477384701454
+mushroom,2,B_no_early_stop (200 epochs),111,1.0,0.9670745212435512
+mushroom,2,C_early_stop + batch 16,26,1.0,0.9476194125509657
+mushroom,2,D_no_early_stop + batch 16,163,1.0,0.9683252841429177
+mushroom,3,"A_proposal (early stop, val=10 rows)",12,0.45436507936507936,0.4325337625792195
+mushroom,3,B_no_early_stop (200 epochs),115,1.0,0.9704137583709365
+mushroom,3,C_early_stop + batch 16,12,0.6745595331612613,0.6696689902116447
+mushroom,3,D_no_early_stop + batch 16,162,1.0,0.9654897678556984
+mushroom,4,"A_proposal (early stop, val=10 rows)",31,0.9799277398635087,0.9372370427541035
+mushroom,4,B_no_early_stop (200 epochs),112,1.0,0.969619262396672
+mushroom,4,C_early_stop + batch 16,16,0.9799277398635087,0.9396859135694324
+mushroom,4,D_no_early_stop + batch 16,163,1.0,0.9659299705102659
+adult,0,"A_proposal (early stop, val=10 rows)",14,0.45750452079566006,0.5038529424891341
+adult,0,B_no_early_stop (200 epochs),200,1.0,0.6598519008559556
+adult,0,C_early_stop + batch 16,12,0.4419642857142857,0.47878791692450917
+adult,0,D_no_early_stop + batch 16,200,1.0,0.64665589344712
+adult,1,"A_proposal (early stop, val=10 rows)",14,0.5016611295681063,0.45029972833144427
+adult,1,B_no_early_stop (200 epochs),197,1.0,0.7098830294221965
+adult,1,C_early_stop + batch 16,22,0.8493068113321278,0.6553133311377981
+adult,1,D_no_early_stop + batch 16,191,1.0,0.7153093131300885
+adult,2,"A_proposal (early stop, val=10 rows)",12,0.4694960212201591,0.46416981319330725
+adult,2,B_no_early_stop (200 epochs),200,1.0,0.7135976612755159
+adult,2,C_early_stop + batch 16,21,0.7844470237108274,0.6534182549268546
+adult,2,D_no_early_stop + batch 16,172,1.0,0.7145693845647894
+adult,3,"A_proposal (early stop, val=10 rows)",14,0.6408295678368672,0.5977216104659705
+adult,3,B_no_early_stop (200 epochs),200,1.0,0.7140686698115359
+adult,3,C_early_stop + batch 16,20,0.8050682261208577,0.661440257318611
+adult,3,D_no_early_stop + batch 16,200,1.0,0.7093895643259747
+adult,4,"A_proposal (early stop, val=10 rows)",14,0.4186046511627907,0.46538355318158964
+adult,4,B_no_early_stop (200 epochs),200,1.0,0.7270666111572307
+adult,4,C_early_stop + batch 16,27,0.8870694522868436,0.7409698120824029
+adult,4,D_no_early_stop + batch 16,200,1.0,0.7242062813383212
+magic_gamma,0,"A_proposal (early stop, val=10 rows)",12,0.31789995866060355,0.32677707362871483
+magic_gamma,0,B_no_early_stop (200 epochs),200,0.9438895746829761,0.7864929462883665
+magic_gamma,0,C_early_stop + batch 16,25,0.7668997668997668,0.7276042534288412
+magic_gamma,0,D_no_early_stop + batch 16,200,1.0,0.7735944588690397
+magic_gamma,1,"A_proposal (early stop, val=10 rows)",14,0.6828644501278772,0.5892046275468117
+magic_gamma,1,B_no_early_stop (200 epochs),200,0.9777183600713013,0.762511752402383
+magic_gamma,1,C_early_stop + batch 16,12,0.7198879551820728,0.6515673541936149
+magic_gamma,1,D_no_early_stop + batch 16,200,1.0,0.7649896607668818
+magic_gamma,2,"A_proposal (early stop, val=10 rows)",13,0.48018193632228723,0.4860806455587755
+magic_gamma,2,B_no_early_stop (200 epochs),200,0.9663337448097856,0.7548292222283909
+magic_gamma,2,C_early_stop + batch 16,12,0.5062908106386367,0.5145188031537532
+magic_gamma,2,D_no_early_stop + batch 16,200,1.0,0.7393419060278801
+magic_gamma,3,"A_proposal (early stop, val=10 rows)",19,0.7814473045167557,0.6543712542825846
+magic_gamma,3,B_no_early_stop (200 epochs),200,1.0,0.7597830662935539
+magic_gamma,3,C_early_stop + batch 16,14,0.7814473045167557,0.6418771308669204
+magic_gamma,3,D_no_early_stop + batch 16,200,1.0,0.7526792106189097
+magic_gamma,4,"A_proposal (early stop, val=10 rows)",19,0.7366771159874608,0.6849191979966793
+magic_gamma,4,B_no_early_stop (200 epochs),200,0.988936829295276,0.7771276073619632
+magic_gamma,4,C_early_stop + batch 16,14,0.7401247401247402,0.668489937581227
+magic_gamma,4,D_no_early_stop + batch 16,200,1.0,0.7704070732455064
