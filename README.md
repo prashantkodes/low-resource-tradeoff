@@ -18,3 +18,7 @@ python3.14 -m venv .venv && .venv/bin/pip install -r thesis_lab/requirements-loc
 - `thesis_lab/docs/`: protocols fixed before each phase, the decision log and the lab notebook.
 
 The dissertation text itself is not included in this repository.
+
+## Licence
+
+The code and the generated results are released under the [MIT Licence](LICENSE). The datasets in `data/raw/` are not covered by it: they remain under the terms of their original sources (the UCI Machine Learning Repository datasets are licensed CC BY 4.0) and are included unchanged for reproducibility. Please cite the original datasets if you reuse them.
